@@ -1,0 +1,14 @@
+C:\nau\Lab3\bin\Release\net7.0\Lab3.exe
+C:\nau\Lab3\bin\Release\net7.0\Lab3.deps.json
+C:\nau\Lab3\bin\Release\net7.0\Lab3.runtimeconfig.json
+C:\nau\Lab3\bin\Release\net7.0\Lab3.dll
+C:\nau\Lab3\bin\Release\net7.0\Lab3.pdb
+C:\nau\Lab3\obj\Release\net7.0\Lab3.GeneratedMSBuildEditorConfig.editorconfig
+C:\nau\Lab3\obj\Release\net7.0\Lab3.AssemblyInfoInputs.cache
+C:\nau\Lab3\obj\Release\net7.0\Lab3.AssemblyInfo.cs
+C:\nau\Lab3\obj\Release\net7.0\Lab3.csproj.CoreCompileInputs.cache
+C:\nau\Lab3\obj\Release\net7.0\Lab3.dll
+C:\nau\Lab3\obj\Release\net7.0\refint\Lab3.dll
+C:\nau\Lab3\obj\Release\net7.0\Lab3.pdb
+C:\nau\Lab3\obj\Release\net7.0\Lab3.genruntimeconfig.cache
+C:\nau\Lab3\obj\Release\net7.0\ref\Lab3.dll
